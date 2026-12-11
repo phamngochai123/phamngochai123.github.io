@@ -1,6 +1,6 @@
 Chính sách quyền riêng tư - Thạch Sanh Truyền Kỳ
 
-Ngày hiệu lực: 26/11/2026
+Ngày hiệu lực: 11/12/2026
 
 1. Giới thiệu
 Chính sách này áp dụng cho ứng dụng Android «Thạch Sanh Truyền Kỳ» (tên tiếng Anh: Thach Sanh Legend, mã gói com.thachsanh.haipn), sau đây gọi là «Game». Game do Phạm Ngọc Hải phát hành. Liên hệ: phamngochai16032020@gmail.com.
@@ -23,7 +23,7 @@ Chúng tôi không bán dữ liệu cá nhân của bạn. Chúng tôi không nh
 Cách Google sử dụng dữ liệu từ các ứng dụng của đối tác: https://policies.google.com/technologies/partner-sites
 
 4. Đồng ý và lựa chọn của bạn
-- Người dùng tại Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh và Thụy Sĩ: Game dùng nền tảng User Messaging Platform (UMP) của Google để hỏi ý kiến đồng ý trước khi hiển thị quảng cáo cá nhân hóa. Bạn có thể thay đổi lựa chọn khi biểu mẫu được hiển thị lại.
+- Người dùng tại Khu vực Kinh tế Châu Âu (EEA), Vương quốc Anh và Thụy Sĩ: Game dùng nền tảng User Messaging Platform (UMP) của Google để hỏi ý kiến đồng ý trước khi hiển thị quảng cáo cá nhân hóa. Bạn có thể thay đổi lựa chọn bất cứ lúc nào bằng nút «Tùy chọn quyền riêng tư» trong Cấu hình của Game.
 - Tắt cá nhân hóa quảng cáo: trong Android vào Cài đặt > Google > Quảng cáo (hoặc Cài đặt > Quyền riêng tư > Quảng cáo) để tắt cá nhân hóa quảng cáo hoặc đặt lại/xóa mã định danh quảng cáo. Tên menu có thể khác tùy hãng máy.
 - Bạn có thể bỏ qua mọi quảng cáo thưởng; các quảng cáo này chỉ xem khi bạn chủ động bấm nút.
 - Bạn có thể quản lý quảng cáo tại https://adssettings.google.com.
@@ -38,7 +38,7 @@ Game không hướng đến trẻ em dưới 13 tuổi và chúng tôi không c�
 Chúng tôi không bán và không chia sẻ dữ liệu cá nhân cho bên thứ ba, ngoại trừ dữ liệu quảng cáo do Google AdMob thu thập trực tiếp như mô tả ở mục 3. Chúng tôi không dùng công cụ phân tích hay theo dõi nào khác.
 
 8. Quyền truy cập thiết bị
-Game chỉ xin quyền truy cập Internet và xem trạng thái mạng (để hiển thị quảng cáo). Game không truy cập vị trí, danh bạ, ảnh, camera hay micro.
+Game xin quyền truy cập Internet và xem trạng thái mạng (để hiển thị quảng cáo). SDK quảng cáo của Google tự thêm một số quyền kỹ thuật: mã định danh quảng cáo (AD_ID), giữ máy thức và chạy tác vụ nền ngắn (WAKE_LOCK, FOREGROUND_SERVICE) để gửi dữ liệu quảng cáo, và đọc trạng thái điện thoại cơ bản (READ_BASIC_PHONE_STATE; quyền này không đọc số điện thoại, cuộc gọi hay tin nhắn). Game không truy cập vị trí, danh bạ, ảnh, camera hay micro.
 
 9. Bảo mật
 Dữ liệu quảng cáo được SDK của Google mã hóa khi truyền. Dữ liệu chơi lưu trên máy được bảo vệ theo cơ chế cách ly ứng dụng của Android.
@@ -53,7 +53,7 @@ phamngochai16032020@gmail.com
 
 Privacy Policy - Thach Sanh Legend
 
-Effective date: 26 November 2026
+Effective date: 11 December 2026
 
 1. Introduction
 This policy applies to the Android app "Thach Sanh Legend" (Vietnamese title: Thạch Sanh Truyền Kỳ, package com.thachsanh.haipn), the "Game". The Game is published by Phạm Ngọc Hải. Contact: phamngochai16032020@gmail.com.
@@ -76,7 +76,7 @@ We do not sell your personal data. We do not receive the above data in an identi
 How Google uses data from partner apps: https://policies.google.com/technologies/partner-sites
 
 4. Consent and your choices
-- Users in the European Economic Area (EEA), the United Kingdom and Switzerland: the Game uses Google's User Messaging Platform (UMP) to ask for your consent before showing personalized ads. You can change your choice when the form is shown again.
+- Users in the European Economic Area (EEA), the United Kingdom and Switzerland: the Game uses Google's User Messaging Platform (UMP) to ask for your consent before showing personalized ads. You can change your choice at any time with the "Privacy options" button in the Game's Settings.
 - Turn off ad personalization: in Android go to Settings > Google > Ads (or Settings > Privacy > Ads) to turn off ad personalization or reset/delete your advertising ID. Menu names may vary by device maker.
 - Rewarded ads are optional and only play when you tap the button.
 - You can manage ads at https://adssettings.google.com.
@@ -91,7 +91,7 @@ The Game is not directed to children under 13 and we do not knowingly collect in
 We do not sell or share personal data with third parties, except for advertising data collected directly by Google AdMob as described in section 3. We use no other analytics or tracking tools.
 
 8. Device permissions
-The Game only requests Internet access and network state (to show ads). It does not access location, contacts, photos, camera or microphone.
+The Game requests Internet access and network state (to show ads). Google's ads SDK adds a few technical permissions: the advertising ID (AD_ID), keeping the device awake and running short background tasks (WAKE_LOCK, FOREGROUND_SERVICE) to deliver ad data, and basic phone state (READ_BASIC_PHONE_STATE; this does not read your phone number, calls or messages). The Game does not access location, contacts, photos, camera or microphone.
 
 9. Security
 Advertising data is encrypted in transit by Google's SDK. Gameplay data on your device is protected by Android's app sandbox.
