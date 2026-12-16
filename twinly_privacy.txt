@@ -1,10 +1,10 @@
 Twinly - Privacy Policy
 
-Last updated: 27/11/2026
+Last updated: 16/12/2026
 Developer: Phạm Ngọc Hải
 Contact: phamngochai16032020@gmail.com
 
-This policy explains what the Android app "Twinly" ("the app") does with information. Twinly lets you run a second copy of apps that are already installed on your phone, each copy with its own data and account. Twinly has no user accounts, no servers of ours and no in-app purchases. We do not collect, sell or upload your personal information.
+This policy explains what the Android app "Twinly" ("the app") does with information. Twinly lets you run a second copy of apps that are already installed on your phone, each copy with its own data and account. Twinly has no user accounts and no servers of ours. It offers one optional in-app purchase that removes ads. We do not collect, sell or upload your personal information.
 
 1. What stays on your device
 - The copies you create and all their data (logins, messages, files of the copied apps) are stored only in Twinly's private storage on your phone. Copies in different spaces are kept apart from each other and from the original app.
@@ -23,20 +23,23 @@ To serve and measure ads, Google and its partners may collect and process, accor
 - In the European Economic Area, the United Kingdom and similar regions, Twinly asks for your consent (Google User Messaging Platform) before ads are requested. You can change your choice at any time in Twinly > Settings > Ad privacy settings.
 - You can reset or delete your advertising ID, or opt out of personalised ads, in Android Settings > Privacy > Ads.
 
-4. App updates
+4. In-app purchase
+You can pay once to remove ads. The payment is handled entirely by Google Play; Twinly never sees or stores your card or payment details. Twinly asks Google Play whether your Google account owns this purchase and stores only that yes/no answer on your device. Once the purchase is active, Twinly no longer requests ads.
+
+5. App updates
 When installed from Google Play, Twinly asks Google Play whether a newer version exists and, if so, shows Google Play's update screen.
 
-5. Children
+6. Children
 Twinly is not directed to children under 13 and we do not knowingly collect personal information from children.
 
-6. Sharing
-We do not sell or share personal information. The only third party that receives data through Twinly's own features is Google (AdMob for ads, Google Play for updates), as described above.
+7. Sharing
+We do not sell or share personal information. The only third party that receives data through Twinly's own features is Google (AdMob for ads, Google Play for purchases and updates), as described above.
 
-7. Data retention and deletion
+8. Data retention and deletion
 All data Twinly stores lives on your device. You can remove a single copy (and its data) in the app, clear a copy's data, or uninstall Twinly to delete everything. Data held by Google for advertising is governed by Google's policies and your Android ad settings.
 
-8. Changes
+9. Changes
 We may update this policy; the date at the top shows the latest version.
 
-9. Contact
+10. Contact
 Questions or requests: phamngochai16032020@gmail.com
